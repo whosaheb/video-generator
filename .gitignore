@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+
+__pycache__/
+*.pyc
+.venv/
+
+channels/*/episodes/**
+!channels/*/episodes/.gitkeep
+
+models/
+lab/
+backups/
